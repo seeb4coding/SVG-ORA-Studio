@@ -1,4 +1,18 @@
-# 🎨 SVG ORA Studio – AI-Powered SVG Generator & Editor
+<div align="center">
+
+# 🎨 SVG ORA Studio
+**Type a sentence → get clean, editable SVG. Free, open-source, runs 100% in your browser.**
+
+[![Try it live](https://img.shields.io/badge/▶_Try_it_live-seeb4coding.in-7c3aed?style=for-the-badge)](https://seeb4coding.in/ai/svg-ora-studio/)
+[![Stars](https://img.shields.io/github/stars/seeb4coding/SVG-ORA-Studio?style=for-the-badge)](https://github.com/seeb4coding/SVG-ORA-Studio/stargazers)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
+
+![React](https://img.shields.io/badge/React-TypeScript-3178c6) ![Gemini](https://img.shields.io/badge/AI-Gemini_%7C_OpenRouter-orange) ![No backend](https://img.shields.io/badge/backend-none-lightgrey)
+
+<img src="docs/demo.gif" width="800" alt="SVG ORA Studio demo: prompt to SVG in seconds">
+
+</div>
+🎨 SVG ORA Studio – AI-Powered SVG Generator & Editor
 **Frontend-Only | React + TypeScript | Google Gemini + OpenRouter AI**
 
 SVG ORA Studio is a free, open-source AI-assisted vector design tool that generates, edits, and refines **beautiful SVG graphics** from natural language prompts — instantly and entirely in the browser.
